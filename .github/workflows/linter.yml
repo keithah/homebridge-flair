@@ -27,7 +27,7 @@ jobs:
     # Name the Job
     name: Lint Code Base
     # Set the agent to run on
-    runs-on: ubicloud-standard-2
+    runs-on: ubuntu-latest
 
     ##################
     # Load all steps #
